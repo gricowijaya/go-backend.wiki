@@ -11,7 +11,6 @@ In the nowadays programming style of the world technology there are many role. S
 You may ask "What do you mean by Behind The Scenes? We're not making a movies here". Well what do I mean by behind the scenes is that backend is the person that take care of the storage and retrieval data for the webpage. Which mean we will interact with the server that store the data.
 
 Imagine if we have a web page with some button that button is created for login just like below.  
-
 ![login-form-firefox](./media/image/login-form-firefox.png)
 
 The Login button from the above image should be functional and should be sending the data the to the server.     
@@ -26,4 +25,7 @@ Database purposes for storing a data such as a product name, product prices etc.
 
 # Gin Framework
 
-Gin framework is to help us to create a REST api with go programming language it is faster then the martini framework.  
+Gin framework is to help us to create a REST api with go programming language it is faster then the martini framework. https://gin-gonic.com/docs/ this framework is to create the http framework. Let's create the example for framework for now.  
+
+Let's move to the next page for now
+
