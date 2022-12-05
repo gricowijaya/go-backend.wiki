@@ -97,6 +97,14 @@ func main() {
 }
 ```
 
-Let's break it down for a second
+The above is the code we get from the `curl` program. It's basically introduce what the framework can do with golang as a backend program just run `go run main.go` and we can go to `localhost:8080/ping`  
 
+and we can see the result of `pong` as we can see from the code
+
+```go
+	// Ping test
+	r.GET("/ping", func(c *gin.Context) {
+		c.String(http.StatusOK, "pong")
+	})
+```
 
