@@ -7,3 +7,4 @@
 * [ORM](https://github.com/gricowijaya/go-backend/wiki/ORM)
 * [Unit-Testing](https://github.com/gricowijaya/go-backend/wiki/Unit-Testing)
 * [Database-Transaction](https://github.com/gricowijaya/go-backend/wiki/Database-Transaction)
+* [Database-Locking](https://github.com/gricowijaya/go-backend/wiki/Database-Locking)
