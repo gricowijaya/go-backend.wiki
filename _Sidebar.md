@@ -9,4 +9,4 @@
 * [Database-Transaction](https://github.com/gricowijaya/go-backend/wiki/Database-Transaction)
 * [Database-Locking](https://github.com/gricowijaya/go-backend/wiki/Database-Locking)
 * [Database-Isolation](https://github.com/gricowijaya/go-backend/wiki/Database-Isolation)
-* [Github-Action-CI](https://github.com/gricowijaya/go-backend/wiki/Github-Action-CI)
+* [Github-Actions-CI](https://github.com/gricowijaya/go-backend/wiki/Github-Actions-CI)
