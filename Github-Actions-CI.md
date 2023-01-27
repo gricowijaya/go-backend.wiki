@@ -62,7 +62,7 @@ jobs:
 
 Here's the demo on github actions
 
-[push-into-github-actions](./media/gif/push-into-github-actions.gif)
+![push-into-github-actions](./media/gif/push-into-github-actions.gif)
 
 After that the setup will be failed because we don't have the make program file in the runner so we can try to create the script for that. Refer to this documentation and there you can see that the migration can be curled in the runner https://github.com/golang-migrate/migrate/tree/master/cmd/migrate
 
