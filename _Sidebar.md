@@ -10,3 +10,8 @@
 * [Database-Locking](https://github.com/gricowijaya/go-backend/wiki/Database-Locking)
 * [Database-Isolation](https://github.com/gricowijaya/go-backend/wiki/Database-Isolation)
 * [Github-Actions-CI](https://github.com/gricowijaya/go-backend/wiki/Github-Actions-CI)
+
+# Chapter 2 
+
+* [Gin-Restful-API](https://github.com/gricowijaya/go-backend/wiki/Gin-Restful-API)
+* [Environment-Variables](https://github.com/gricowijaya/go-backend/wiki/Environment-Variables)
