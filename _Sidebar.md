@@ -16,3 +16,4 @@
 * [Gin-Restful-API](https://github.com/gricowijaya/go-backend/wiki/Gin-Restful-API)
 * [Environment-Variables](https://github.com/gricowijaya/go-backend/wiki/Environment-Variables)
 * [Mock-DB](https://github.com/gricowijaya/go-backend/wiki/Mock-DB)
+* [Transfer-Money-API](https://github.com/gricowijaya/go-backend/wiki/Transfer-Money-API)
